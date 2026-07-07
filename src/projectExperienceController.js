@@ -75,6 +75,42 @@ const PROJECTS = [
       impact: 'Helping users make informed financial decisions through intuitive budgeting and expense tracking.',
       status: '🚧 In Development'
     }
+  },
+  {
+    category: 'AI Voice',
+    title: 'VoiceFlow Pro',
+    icon: '🎙️',
+    image: '/screenshots/voiceflow.png',
+    summary: 'A modern multilingual text-to-speech platform featuring tone presets, speech synthesis, playback controls, and real-time visualization.',
+    tech: ['React', 'Node.js', 'Web Audio API', 'SpeechSynthesis'],
+    github: 'https://github.com/sanya-6976/VOICEFLOW_PRO',
+    live: '#',
+    liveEnabled: false,
+    liveLabel: 'Coming Soon',
+    featured: false,
+    metrics: {
+      category: 'AI Voice',
+      impact: 'Enabling interactive speech synthesis and audio control presets with real-time feedback.',
+      status: '🚧 In Development'
+    }
+  },
+  {
+    category: 'Cyber Security',
+    title: 'Cipher Cloud',
+    icon: '🔐',
+    image: '/screenshots/ciphercloud.png',
+    summary: 'A cyber-terminal encryption platform supporting Caesar Cipher, Hashing, Morse Code, encrypted QR generation, QR scanning, and secure messaging.',
+    tech: ['React', 'Node.js', 'Cryptography', 'QR Code API'],
+    github: 'https://github.com/sanya-6976/CIPHER_CLOUD',
+    live: '#',
+    liveEnabled: false,
+    liveLabel: 'Coming Soon',
+    featured: false,
+    metrics: {
+      category: 'Cyber Security',
+      impact: 'Providing a clean, developer-focused terminal interface for cryptography and secure tools.',
+      status: '✅ Completed'
+    }
   }
 ];
 
