@@ -6,9 +6,10 @@ const NODES = [
   { key: 'EMAIL', label: 'DIRECT EMAIL', shapeKey: 'crystal', url: 'mailto:sanyakumarjaiswal@gmail.com', tooltip: 'sanyakumarjaiswal@gmail.com', color: '#00E5FF' },
   { key: 'LINKEDIN', label: 'LINKEDIN', shapeKey: 'tower', url: 'https://linkedin.com/in/sanya-jaiswal-ba1a55354', tooltip: 'linkedin.com/in/sanya-jaiswal-ba1a55354', color: '#3B82F6' },
   { key: 'GITHUB', label: 'GITHUB', shapeKey: 'code', url: 'https://github.com/sanya-6976', tooltip: 'github.com/sanya-6976', color: '#8B5CF6' },
-  { key: 'RESUME', label: 'RESUME', shapeKey: 'archive', url: '#', tooltip: 'View My Resume', color: '#00E5FF' },
-  { key: 'LOCATION', label: 'LOCATION', shapeKey: 'beacon', url: '#', tooltip: 'Delhi NCR • Gurgaon • Noida', color: '#8B5CF6' },
-  { key: 'AVAILABILITY', label: 'AVAILABILITY', shapeKey: 'build', url: '#', tooltip: 'Open to Opportunities', color: '#00E5FF' }
+  { key: 'PORTFOLIO', label: 'PORTFOLIO', shapeKey: 'creative', url: 'https://portfolio-website-psi-orpin-23.vercel.app', tooltip: 'portfolio-website-psi-orpin-23.vercel.app', color: '#00E5FF' },
+  { key: 'RESUME', label: 'RESUME', shapeKey: 'archive', url: '/Sanya_Jaiswal_Resume.pdf', tooltip: 'View / Download PDF Resume', color: '#8B5CF6' },
+  { key: 'LOCATION', label: 'LOCATION', shapeKey: 'beacon', url: '#', tooltip: 'Delhi NCR • Gurgaon • Noida', color: '#00E5FF' },
+  { key: 'AVAILABILITY', label: 'AVAILABILITY', shapeKey: 'build', url: '#', tooltip: 'Open to Opportunities', color: '#3B82F6' }
 ];
 
 const MODULES = [

@@ -2539,7 +2539,7 @@ const FACE_CONTENT = {
     { title: 'LinkedIn', tag: 'NETWORK', desc: 'https://www.linkedin.com/in/sanya-jaiswal-ba1a55354', link: 'https://www.linkedin.com/in/sanya-jaiswal-ba1a55354' },
     { title: 'Email', tag: 'CONTACT', desc: 'sanyakumarjaiswal@gmail.com', link: 'mailto:sanyakumarjaiswal@gmail.com' },
     { title: 'Location', tag: 'AVAILABLE', desc: 'Delhi NCR • Gurgaon • Noida' },
-    { title: 'Resume', tag: 'COMING SOON', desc: 'Resume will be added after portfolio completion.' },
+    { title: 'Resume', tag: 'DOWNLOAD', desc: 'View / Download my professional PDF resume.', link: '/Sanya_Jaiswal_Resume.pdf' },
     { title: 'Portfolio', tag: 'LIVE NOW', desc: 'https://portfolio-website-psi-orpin-23.vercel.app', link: 'https://portfolio-website-psi-orpin-23.vercel.app' }
   ],
   BOTTOM: [
