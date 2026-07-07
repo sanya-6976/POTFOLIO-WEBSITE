@@ -4,7 +4,7 @@
 
 ### *An Interactive 3D Rubik's Cube Portfolio Experience*
 
-[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Coming_Soon-0d1117?style=for-the-badge&labelColor=161b22)](https://sanya-sharma.com/)
+[![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-Vercel-0d1117?style=for-the-badge&labelColor=161b22)](https://portfolio-website-psi-orpin-23.vercel.app)
 [![GitHub Stars](https://img.shields.io/github/stars/sanya-6976/POTFOLIO-WEBSITE?style=for-the-badge&logo=github&color=0d1117&labelColor=161b22)](https://github.com/sanya-6976/POTFOLIO-WEBSITE/stargazers)
 [![License](https://img.shields.io/badge/License-MIT-0d1117?style=for-the-badge&labelColor=161b22)](LICENSE)
 
@@ -18,7 +18,7 @@
 
 <br>
 
-[Explore Projects](#-featured-projects) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Getting Started](#-getting-started) · [Architecture](#-architecture)
+[Explore Projects](#-featured-projects) · [Tech Stack](#%EF%B8%8F-tech-stack) · [Getting Started](#-getting-started) · [Architecture](#-architecture) · [Live Demo](https://portfolio-website-psi-orpin-23.vercel.app)
 
 </div>
 
