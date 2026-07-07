@@ -43,6 +43,7 @@ const PROJECTS = [
     title: 'Notion AI Study Planner',
     icon: '📚',
     image: '/screenshots/notionai.png',
+    video: '/screenshots/NOTION-AI.mp4.mp4',
     summary: 'An AI-powered study planner that generates personalized schedules, summarizes notes, creates quizzes, and helps students learn more efficiently.',
     tech: ['React', 'Node.js', 'MongoDB', 'LangChain', 'OpenAI API', 'FastAPI'],
     github: 'https://github.com/sanya-6976/notion-ai-study-planner',
@@ -61,6 +62,7 @@ const PROJECTS = [
     title: 'BudgetMate',
     icon: '💰',
     image: '/screenshots/budgetmate.png',
+    video: '/screenshots/BUDGET-MATE.mp4.mp4',
     summary: 'A smart personal finance application that helps users manage expenses, monitor budgets, and gain better control over their spending habits.',
     tech: ['React', 'Node.js', 'Express.js', 'MongoDB', 'Chart.js'],
     github: 'https://github.com/sanya-6976/BUDGET-MATE',
@@ -252,7 +254,10 @@ export class ProjectExperienceController {
     panel.innerHTML = `
       <div class="proj-preview-active">
         <div class="proj-preview-image-wrapper">
-          <img src="${p.image}" class="proj-preview-image" alt="${p.title}" />
+          ${p.video 
+            ? `<video src="${p.video}" class="proj-preview-image" autoplay loop muted playsinline controls style="object-fit: cover; width: 100%; height: 100%; border-radius: 12px;"></video>` 
+            : `<img src="${p.image}" class="proj-preview-image" alt="${p.title}" />`
+          }
         </div>
         
         <div class="proj-preview-header">
@@ -320,6 +325,12 @@ export class ProjectExperienceController {
         { opacity: 0, y: 12, scale: 0.98 },
         { opacity: 1, y: 0, scale: 1.0, duration: 0.45, ease: 'power3.out' }
       );
+    }
+
+    // Programmatically trigger video playback (browsers block autoplay from attributes alone)
+    const vid = panel.querySelector('video');
+    if (vid) {
+      vid.play().catch(() => {});
     }
   }
 

@@ -2499,12 +2499,12 @@ const FACE_LABELS = {
 
 const FACE_CONTENT = {
   FRONT: [
-    { title: 'NeuroAssist AI ⭐', tag: 'AI HEALTHCARE', desc: 'AI-powered rehabilitation platform for children with Cerebral Palsy featuring posture detection, therapy guidance, parent dashboard, progress tracking, and computer vision.', img: '/projects/neuroassist.webp' },
-    { title: 'Fraud Detection Model', tag: 'MACHINE LEARNING', desc: 'Machine learning model that predicts fraudulent financial transactions using feature engineering and predictive analytics.', img: '/projects/fraud-detection.webp' },
-    { title: 'Notion AI Study Planner', tag: 'GENERATIVE AI', desc: 'AI study planner that generates schedules, quizzes, notes, and personalized learning plans using modern LLM workflows.', img: '/projects/notion-ai.webp' },
-    { title: 'BudgetMate', tag: 'PERSONAL FINANCE', desc: 'Expense management platform that visualizes spending habits and helps users build better financial discipline.', img: '/projects/budgetmate.webp' },
-    { title: 'VoiceFlow Pro', tag: 'AI VOICE', desc: 'Modern multilingual text-to-speech platform featuring tone presets, speech synthesis, playback controls, and real-time visualization.', img: '/projects/voiceflow.webp' },
-    { title: 'Cipher Cloud', tag: 'CYBER SECURITY', desc: 'Cyber-terminal encryption platform supporting Caesar Cipher, Hashing, Morse Code, encrypted QR generation, QR scanning, and secure messaging.', img: '/projects/cipher-cloud.webp' }
+    { title: 'NeuroAssist AI ⭐', tag: 'AI HEALTHCARE', desc: 'AI-powered rehabilitation platform for children with Cerebral Palsy featuring posture detection, therapy guidance, parent dashboard, progress tracking, and computer vision.', img: '/projects/neuroassist.png' },
+    { title: 'Fraud Detection Model', tag: 'MACHINE LEARNING', desc: 'Machine learning model that predicts fraudulent financial transactions using feature engineering and predictive analytics.', img: '/projects/fraud-detection.png' },
+    { title: 'Notion AI Study Planner', tag: 'GENERATIVE AI', desc: 'AI study planner that generates schedules, quizzes, notes, and personalized learning plans using modern LLM workflows.', img: '/projects/notion-ai.png' },
+    { title: 'BudgetMate', tag: 'PERSONAL FINANCE', desc: 'Expense management platform that visualizes spending habits and helps users build better financial discipline.', img: '/projects/budgetmate.png' },
+    { title: 'VoiceFlow Pro', tag: 'AI VOICE', desc: 'Modern multilingual text-to-speech platform featuring tone presets, speech synthesis, playback controls, and real-time visualization.', img: '/projects/voiceflow.png' },
+    { title: 'Cipher Cloud', tag: 'CYBER SECURITY', desc: 'Cyber-terminal encryption platform supporting Caesar Cipher, Hashing, Morse Code, encrypted QR generation, QR scanning, and secure messaging.', img: '/projects/cipher-cloud.png' }
   ],
   LEFT: [
     { title: 'Python', tag: 'Programming Language', desc: 'Building AI, automation, and backend systems.', logo: 'python' },
