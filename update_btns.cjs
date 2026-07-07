@@ -1,0 +1,5 @@
+const fs = require('fs');
+let c = fs.readFileSync('src/achievementExperienceController.js', 'utf8');
+c = c.replace(/<button id=""achievement-prev"".*?>.*?<\/button>/s, '<button id=""achievement-prev"" style=""z-index: 9999999 !important; pointer-events: auto !important; position: relative; cursor:pointer;"" onmousedown=""window.acCtrl && window.acCtrl.previousAchievement()"" ontouchstart=""window.acCtrl && window.acCtrl.previousAchievement()"" onclick=""window.acCtrl && window.acCtrl.previousAchievement()"">? Previous</button>');
+c = c.replace(/<button id=""achievement-next"".*?>.*?<\/button>/s, '<button id=""achievement-next"" style=""z-index: 9999999 !important; pointer-events: auto !important; position: relative; cursor:pointer;"" onmousedown=""window.acCtrl && window.acCtrl.nextAchievement()"" ontouchstart=""window.acCtrl && window.acCtrl.nextAchievement()"" onclick=""window.acCtrl && window.acCtrl.nextAchievement()"">Next ?</button>');
+fs.writeFileSync('src/achievementExperienceController.js', c, 'utf8');

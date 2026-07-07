@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head><meta http-equiv=\Pragma\ content=\no-cache\ /><meta http-equiv=\Expires\ content=\0\ />
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sanya Sharma — Software & AI Engineer. Explore interactive 3D WebGL voxel simulation, full-stack architectures, and machine learning models in this premium anti-gravity Rubik's cube portfolio." />
+  <meta name="keywords" content="Sanya Sharma, Data Science, Software Engineering, AI Engineer, Three.js, WebGL, Portfolio, anti-gravity cube, developer portfolio, rubik's cube 3d" />
+  <meta name="author" content="Sanya Sharma" />
+  
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sanya-sharma.com/" />
+  <meta property="og:title" content="Sanya Sharma — Creative Software & AI Engineer" />
+  <meta property="og:description" content="Explore an interactive 3D anti-gravity Rubik's cube portfolio demonstrating advanced full-stack software and machine learning accomplishments." />
+  <meta property="og:image" content="https://sanya-sharma.com/screenshots/shellsage.png" />
+
+  <!-- Twitter -->
+  <meta property="twitter:card" content="summary_large_image" />
+  <meta property="twitter:url" content="https://sanya-sharma.com/" />
+  <meta property="twitter:title" content="Sanya Sharma — Creative Software & AI Engineer" />
+  <meta property="twitter:description" content="Explore an interactive 3D anti-gravity Rubik's cube portfolio demonstrating advanced full-stack software and machine learning accomplishments." />
+  <meta property="twitter:image" content="https://sanya-sharma.com/screenshots/shellsage.png" />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Sanya Sharma",
+    "jobTitle": "Software & AI Engineer",
+    "url": "https://sanya-sharma.com/",
+    "sameAs": [
+      "https://github.com",
+      "https://linkedin.com"
+    ],
+    "description": "Software & AI Engineer specializing in machine learning modeling, web architectures, and interactive WebGL graphics."
+  }
+  </script>
+
+  <title>Sanya Jaiswal — Creative Software & AI Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&family=Outfit:wght@200;300;400;500;600&family=Space+Grotesk:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css?v=462" />
+  </head>
+  <body class="loading">
+    <!-- Canvas (fixed, full-screen) -->
+    <canvas id="canvas3d"></canvas>
+
+    <!-- Section Progress Bar -->
+    <div id="section-progress">
+      <div id="section-progress-bar"></div>
+    </div>
+
+    <!-- Center Portal Tooltip -->
+    <div id="portal-tooltip" class="portal-tooltip">
+      <div class="tooltip-content">
+        <span class="tooltip-accent">✦</span> Explore My Journey
+      </div>
+    </div>
+
+    <!-- Cinematic Loader -->
+    <div id="loader">
+      <div class="loader-content">
+        <div class="loader-tag">INITIALISING</div>
+        <h1 class="loader-title">SANYAOS</h1>
+        <div class="loader-bar-container">
+          <div class="loader-bar" id="loader-bar"></div>
+        </div>
+        <div class="loader-status" id="loader-status">INITIALISING CORE...</div>
+      </div>
+    </div>
+
+    <!-- Origin HUD Overlay -->
+    <div id="hud">
+      <!-- Main Text Block -->
+      <div class="origin-brand">
+        <p class="origin-subtitle" style="text-transform: none; margin-bottom: 0px; font-weight: 300;">Hello, I'm <span style="color: var(--primary-glow);">✦</span></p>
+        <h1 class="origin-title">SANYA JAISWAL</h1>
+        <div class="origin-line"></div>
+        <p class="origin-subtitle" style="font-weight: 500; font-size: 1.1em; color: var(--accent-blue);">Data Science Undergraduate<br><span style="color: var(--white-text);">Building AI-Powered Software</span></p>
+        <p class="origin-subtitle" style="margin-top: 20px; max-width: 400px; opacity: 0.85; line-height: 1.6;">I build intelligent software combining AI, machine learning, and modern engineering to solve meaningful real-world problems.</p>
+        
+        <!-- Overload / Restore Panel (CTA Buttons) -->
+        <div id="overload-panel" class="overload-panel" style="flex-direction: row; gap: 15px; margin-top: 30px;">
+          <button id="overload-btn" class="overload-btn">
+            <span class="overload-btn-glow"></span>
+            <span class="overload-btn-text">EXPLORE JOURNEY ↗</span>
+          </button>
+          <button class="overload-btn" onclick="const c = document.getElementById('scroll-container'); if(c) { window.scrollTo({top: 0}); c.scrollTop = (c.scrollHeight - c.clientHeight) * 0.70; }" style="border-color: rgba(255,255,255,0.3); color: #fff; background: transparent; box-shadow: none;">
+            <span class="overload-btn-glow" style="background: radial-gradient(circle at center, rgba(255,255,255,0.1) 0%, transparent 70%);"></span>
+            <span class="overload-btn-text">VIEW PROJECTS ↗</span>
+          </button>
+          <p id="overload-status" class="overload-status" style="display: none;">REACTOR CORE: STABLE</p>
+        </div>
+        <p class="origin-status-hud" id="status-hud" style="display: none;">SYSTEM: INTEGRATED</p>
+      </div>
+
+      <!-- Navigation Core Annotation (HUD) -->
+      <div class="nav-core-hud">
+        <div class="nav-core-title">NAVIGATION CORE</div>
+        <div class="nav-core-item">
+          <span class="nav-core-icon">◎</span>
+          <span>Click the glowing center to explore SanyaOS</span>
+        </div>
+        <div class="nav-core-item">
+          <span class="nav-core-icon">↻</span>
+          <span>Rotate to explore different sections</span>
+        </div>
+        <div class="nav-core-item">
+          <span class="nav-core-icon">◈</span>
+          <span>Each face represents a part of my journey</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Left Branding & Top Navigation -->
+    <header class="hero-header">
+      <div class="hero-brand">
+        <span class="brand-text">&lt;/&gt; SanyaOS</span>
+        <span class="brand-indicator"></span>
+      </div>
+      
+      <!-- Hamburger Menu Button (Mobile/Tablet) -->
+      <button id="mobile-menu-btn" aria-label="Toggle Menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="hero-nav" id="main-nav">
+        <a href="#skills" data-target="skills">SKILLS</a>
+        <a href="#achievements" data-target="achievements">ACHIEVEMENTS</a>
+        <a href="#projects" data-target="projects">PROJECTS</a>
+        <a href="#journey" data-target="journey">JOURNEY</a>
+        <a href="#connect" data-target="connect">CONNECT</a>
+      </nav>
+    </header>
+
+    <!-- Bottom Layout: Social Icons (Left) & Availability Status (Right) -->
+    <footer class="hero-footer">
+      <div class="hero-social">
+        <a href="https://github.com/sanya-6976" target="_blank" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+        <a href="https://www.linkedin.com/in/sanya-jaiswal-ba1a55354/" target="_blank" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg></a>
+        <a href="mailto:sanyakumarjaiswal@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></a>
+      </div>
+      <div class="hero-availability">
+        <div class="availability-title">
+          <span class="availability-indicator"></span> OPEN TO INTERNSHIPS
+        </div>
+        <div class="availability-roles">AI/ML • Software Engineering • Data Science</div>
+      </div>
+    </footer>
+
+    <!-- Audio Control — bottom-right corner, glassmorphism -->
+    <div id="audio-control" class="audio-control">
+      <button id="audio-toggle" class="audio-toggle-btn" aria-label="Toggle Audio">
+        <svg id="audio-icon-off" class="audio-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M11 5L6 9H2v6h4l5 4V5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <line x1="23" y1="9" x2="17" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <line x1="17" y1="9" x2="23" y2="15" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+        <svg id="audio-icon-on" class="audio-icon hidden" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M11 5L6 9H2v6h4l5 4V5z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M15.54 8.46a5 5 0 0 1 0 7.07" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+          <path d="M19.07 4.93a10 10 0 0 1 0 14.14" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <!-- Expanded audio panel (shown on hover) -->
+      <div class="audio-panel" id="audio-panel">
+        <!-- Volume slider -->
+        <div class="audio-vol-row">
+          <span class="audio-vol-icon">◎</span>
+          <input type="range" id="volume-slider" class="audio-slider" min="0" max="100" value="15" aria-label="Volume">
+          <span class="audio-vol-pct" id="volume-pct">15%</span>
+        </div>
+        <!-- Hidden file input for background API compatibility -->
+        <input type="file" id="audio-file-input" class="audio-file-input" style="display:none !important;">
+      </div>
+    </div>
+
+    <!-- Interactive Section Content Overlay -->
+    <div id="cube-section-overlay" class="cube-section-overlay hidden">
+      <button class="overlay-back-btn" id="overlay-back-btn">
+        <span class="back-arrow">←</span> BACK TO CUBE OS
+      </button>
+      <div class="overlay-content-panel" id="overlay-content-panel">
+        <!-- Dynamically populated content -->
+      </div>
+    </div>
+
+    <!-- Fade overlay for cinematic transitions -->
+    <div id="fade-overlay"></div>
+
+    <!-- Field interaction hint (fades after 8s) -->
+    <div class="field-hint" id="field-hint">MOVE CURSOR TO DISTURB THE FIELD</div>
+
+    <!-- Preview Hub Grid — 2D glassmorphic radial overlay shown on face hover -->
+    <div id="preview-hub-grid" aria-live="polite" aria-label="Face content preview">
+      <!-- Header -->
+      <div class="preview-hub-header">
+        <span id="preview-hub-title" class="preview-hub-title">PROJECTS</span>
+        <span id="preview-hub-subtitle" class="preview-hub-subtitle">DATA SCIENCE  •  SOFTWARE ENGINEERING  •  AI</span>
+      </div>
+
+      <!-- Top row -->
+      <div class="preview-hub-row preview-hub-row-top">
+        <div id="cell-top-left"   class="preview-hub-cell"></div>
+        <div id="cell-top-center" class="preview-hub-cell"></div>
+        <div id="cell-top-right"  class="preview-hub-cell"></div>
+      </div>
+
+      <!-- Middle row: flanks only (cube fills the center gap) -->
+      <div class="preview-hub-row preview-hub-row-middle">
+        <div id="cell-middle-left"  class="preview-hub-cell"></div>
+        <div class="preview-hub-cube-gap" aria-hidden="true"></div>
+        <div id="cell-middle-right" class="preview-hub-cell"></div>
+      </div>
+
+      <!-- Bottom row -->
+      <div class="preview-hub-row preview-hub-row-bottom">
+        <div id="cell-bottom-left"   class="preview-hub-cell"></div>
+        <div id="cell-bottom-center" class="preview-hub-cell"></div>
+        <div id="cell-bottom-right"  class="preview-hub-cell"></div>
+      </div>
+    </div>
+
+    <!-- Skills Experience overlay root (Phase 4) -->
+    <div id="skills-experience-root"></div>
+
+    <!-- Achievements overlay root (Phase 5) -->
+    <div id="achievements-root"></div>
+
+    <!-- Projects overlay root (Phase 6) -->
+    <div id="projects-root"></div>
+
+    <!-- About Me overlay root (Phase 7) -->
+    <div id="about-root"></div>
+
+    <!-- Contact Quantum Gateway root (Phase 8) -->
+    <div id="contact-root"></div>
+
+    <!-- Finale Thank You & Heart root (Phase 9) -->
+    <div id="finale-root"></div>
+
+
+
+    <!-- Scroll Catcher (Hidden originally, enabled in Phase 3) -->
+    <div id="scroll-container" style="display: none; position: absolute; top: 0; left: 0; width: 100%; height: 100vh; overflow-y: auto; overflow-x: hidden; z-index: 999; pointer-events: none;">
+      <div id="scroll-content" style="pointer-events: none;"></div>
+    </div>
+
+    <!-- Custom cursor elements -->
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
