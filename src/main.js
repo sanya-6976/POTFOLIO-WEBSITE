@@ -2347,10 +2347,13 @@ function populateOverlayContent(face) {
         <h2 class="overlay-title">FEATURED PROJECTS</h2>
         <div class="overlay-subtitle">ENGINEERED ECOSYSTEMS</div>
       </div>
-      <div style="display: flex; flex-direction: column; gap: 20px;">
+      <div style="display: flex; flex-direction: column; gap: 20px; padding-bottom: 40px;">
         ${renderProjectCard('NeuroAssist AI', 'PYTHON / FASTAPI / REACT', 'An AI-powered therapy assistant supporting children with Cerebral Palsy through interactive rehabilitation.', 'https://github.com/sanya-6976/NEURO-NEXUS')}
         ${renderProjectCard('Fraud Detection Model', 'PYTHON / SCIKIT-LEARN', 'A machine learning model analyzing transaction patterns to reliably identify fraudulent financial activities.', 'https://github.com/sanya-6976/FRAUD_DETECTION_MODEL')}
         ${renderProjectCard('Notion AI Study Planner', 'REACT / NODE / LANGCHAIN', 'An AI-powered study planner generating personalized schedules, summaries, and quizzes for students.', 'https://github.com/sanya-6976/notion-ai-study-planner')}
+        ${renderProjectCard('BudgetMate', 'REACT / NODE / EXPRESS / MONGO', 'A smart personal finance application that helps users manage expenses, monitor budgets, and gain better control.', 'https://github.com/sanya-6976/BUDGET-MATE')}
+        ${renderProjectCard('VoiceFlow Pro', 'REACT / NODE / WEB AUDIO', 'A modern multilingual text-to-speech platform featuring tone presets, speech synthesis, playback controls, and visualization.', 'https://github.com/sanya-6976/VOICEFLOW_PRO')}
+        ${renderProjectCard('Cipher Cloud', 'REACT / NODE / CRYPTOGRAPHY', 'A cyber-terminal encryption platform supporting Caesar Cipher, Hashing, Morse Code, encrypted QR generation, and scanning.', 'https://github.com/sanya-6976/CIPHER_CLOUD')}
       </div>
     `;
   } else if (face === 'LEFT') {
