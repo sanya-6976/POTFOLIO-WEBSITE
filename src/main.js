@@ -2411,6 +2411,7 @@ function populateOverlayContent(face) {
         ${renderProjectCard('Email', 'DIRECT MESSAGE', 'Drop me an email directly for collaborations, inquiries, or coffee chats.', 'mailto:sanyakumarjaiswal@gmail.com')}
         ${renderProjectCard('LinkedIn', 'PROFESSIONAL NETWORK', 'Connect with my professional network, career progress, and updates.', 'https://linkedin.com/in/sanya-jaiswal-ba1a55354')}
         ${renderProjectCard('GitHub', 'DEVELOPMENT ARCHIVE', 'Explore my open source contributions, repositories, and active development.', 'https://github.com/sanya-6976')}
+        ${renderProjectCard('Portfolio', 'LIVE DEMO', 'Explore the interactive WebGL anti-gravity cube portfolio website.', 'https://portfolio-website-psi-orpin-23.vercel.app')}
         ${renderProjectCard('Resume', 'CREDENTIAL PORTFOLIO', 'Download my professional resume detailing career history and skills.', '#')}
       </div>
     `;
@@ -2539,7 +2540,7 @@ const FACE_CONTENT = {
     { title: 'Email', tag: 'CONTACT', desc: 'sanyakumarjaiswal@gmail.com', link: 'mailto:sanyakumarjaiswal@gmail.com' },
     { title: 'Location', tag: 'AVAILABLE', desc: 'Delhi NCR • Gurgaon • Noida' },
     { title: 'Resume', tag: 'COMING SOON', desc: 'Resume will be added after portfolio completion.' },
-    { title: 'Portfolio', tag: 'COMING SOON', desc: 'Portfolio URL will be added after deployment.' }
+    { title: 'Portfolio', tag: 'LIVE NOW', desc: 'https://portfolio-website-psi-orpin-23.vercel.app', link: 'https://portfolio-website-psi-orpin-23.vercel.app' }
   ],
   BOTTOM: [
     { title: 'Google Certifications', tag: 'MILESTONE', desc: 'Future roadmap milestone' },
