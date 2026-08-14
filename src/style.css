@@ -4659,11 +4659,12 @@ body.cursor-hover #cursor-dot {
   .hero-header { flex-direction: column; align-items: center; gap: 10px; }
   .hero-nav { position: relative; top: 0; transform: none; left: 0; width: 100%; justify-content: center; overflow-x: auto; padding-bottom: 10px; gap: 20px; }
   .hero-nav::-webkit-scrollbar { display: none; }
-  .origin-brand { left: 5%; right: 5%; text-align: center; }
-  .origin-title { font-size: 38px; }
-  .origin-subtitle { font-size: 30px; }
-  .origin-description { font-size: 14px; max-width: 100%; margin: 0 auto 30px auto; }
-  .origin-actions { justify-content: center; flex-wrap: wrap; gap: 12px; }
+  .origin-brand { left: 5%; right: 5%; text-align: center; top: 40%; }
+  .origin-title { font-size: clamp(24px, 7vw, 36px); letter-spacing: 0.2em; }
+  .origin-line { margin: 0 auto 15px auto; }
+  .origin-subtitle { font-size: 14px !important; line-height: 1.4; }
+  .origin-description { font-size: 13px; max-width: 100%; margin: 0 auto 20px auto; }
+  .origin-actions { justify-content: center; flex-wrap: wrap; gap: 10px; }
   .scroll-indicator-container { bottom: 20px; }
   
   /* Overlays */

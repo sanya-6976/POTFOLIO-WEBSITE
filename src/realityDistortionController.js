@@ -86,8 +86,8 @@ export class RealityDistortionController {
 
       let targetBloom = bloomPass.strength + spike + leakSin + this.bloomBoost;
       
-      // Never exceed 0.37 (cinematic & restrained)
-      bloomPass.strength = Math.min(targetBloom, 0.37);
+      // Never exceed 0.18 (cinematic & restrained)
+      bloomPass.strength = Math.min(targetBloom, 0.18);
     }
 
     // ── 6. ATMOSPHERIC RIPPLE PHASE ──────────────────────────────────────────

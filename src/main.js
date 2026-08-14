@@ -34,14 +34,14 @@ const isMobile = isMobileDevice || window.innerWidth < 768;
 
 const getDeviceProfile = () => {
   const w = window.innerWidth;
-  // bloomBase is raw strength (user requested Desktop:0.65, Tablet:0.55, Mobile:0.45)
+  // bloomBase is raw strength (reduced to Desktop:0.22, Tablet:0.18, Mobile:0.12 for clean, professional look)
   // noiseBase is raw grainStrength (Desktop:0.06, Tablet:0.04, Mobile:0.02)
   // particleScale scales down the 4980 particle count (Desktop:1, Laptop:0.75, Tablet:0.45, Mobile:0.25)
-  if (w >= 1440) return { type: 'desktop', pixelRatio: 2.0, shadowMap: 2048, targetX: 1.7, scale: 0.92, particlescale: 0.92, bloomBase: 0.65, noiseBase: 0.06 };
-  if (w >= 1280) return { type: 'laptop', pixelRatio: 1.75, shadowMap: 2048, targetX: 1.2, scale: 0.92, particlescale: 0.69, bloomBase: 0.65, noiseBase: 0.06 };
-  if (w >= 768) return { type: 'tablet', pixelRatio: 1.5, shadowMap: 1024, targetX: 0.8, scale: 0.78, particleScale: 0.45, bloomBase: 0.55, noiseBase: 0.04 };
-  if (w >= 480) return { type: 'mobile', pixelRatio: 1.25, shadowMap: 512, targetX: 0, scale: 0.69, particleScale: 0.25, bloomBase: 0.45, noiseBase: 0.02 };
-  return { type: 'mobileSmall', pixelRatio: 1.0, shadowMap: 512, targetX: 0, scale: 0.64, particleScale: 0.15, bloomBase: 0.40, noiseBase: 0.02 };
+  if (w >= 1440) return { type: 'desktop', pixelRatio: 2.0, shadowMap: 2048, targetX: 1.7, scale: 0.92, particlescale: 0.92, bloomBase: 0.22, noiseBase: 0.06 };
+  if (w >= 1280) return { type: 'laptop', pixelRatio: 1.75, shadowMap: 2048, targetX: 1.2, scale: 0.92, particlescale: 0.69, bloomBase: 0.22, noiseBase: 0.06 };
+  if (w >= 768) return { type: 'tablet', pixelRatio: 1.5, shadowMap: 1024, targetX: 0.8, scale: 0.78, particleScale: 0.45, bloomBase: 0.18, noiseBase: 0.04 };
+  if (w >= 480) return { type: 'mobile', pixelRatio: 1.25, shadowMap: 512, targetX: 0, scale: 0.69, particleScale: 0.25, bloomBase: 0.12, noiseBase: 0.02 };
+  return { type: 'mobileSmall', pixelRatio: 1.0, shadowMap: 512, targetX: 0, scale: 0.64, particleScale: 0.15, bloomBase: 0.10, noiseBase: 0.02 };
 };
 window.currentDeviceProfile = getDeviceProfile(); let currentDeviceProfile = window.currentDeviceProfile;
 
@@ -1047,7 +1047,7 @@ function animate(timestamp) {
     skillsBloomFactor = THREE.MathUtils.lerp(skillsBloomFactor, targetSkillsFactor, 0.08);
 
     // Apply Skills section refinements to bloom strength, radius, and threshold
-    const finalStrength = THREE.MathUtils.lerp(Math.min(dynamicBloomTarget, 0.37), Math.min(dynamicBloomTarget, 0.37) * 0.75, skillsBloomFactor);
+    const finalStrength = THREE.MathUtils.lerp(Math.min(dynamicBloomTarget, 0.18), Math.min(dynamicBloomTarget, 0.18) * 0.75, skillsBloomFactor);
     window.bloomPass.strength = finalStrength;
     window.bloomPass.radius = THREE.MathUtils.lerp(0.55, 0.42, skillsBloomFactor);
     window.bloomPass.threshold = THREE.MathUtils.lerp(0.84, 0.89, skillsBloomFactor);
