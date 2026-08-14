@@ -18,7 +18,7 @@ export class CameraEffectsManager {
     this.chromaticIntensity = 0.0;
     this.chromaticDecay = 4.2;
 
-    this.bloomIntensity = 1.0;
+    this.bloomIntensity = 0.0;
     this.bloomDecay = 3.5;
   }
 
@@ -72,9 +72,10 @@ export class CameraEffectsManager {
 
     // 4. Bloom intensity spike decay
     if (this.bloomPass) {
+      const baseStrength = window.currentDeviceProfile ? window.currentDeviceProfile.bloomBase : 0.22;
       this.bloomPass.strength = THREE.MathUtils.lerp(
         this.bloomPass.strength, 
-        0.36 + this.bloomIntensity * 2.5, 
+        baseStrength + this.bloomIntensity * 0.4, 
         0.1
       );
       this.bloomIntensity *= Math.exp(-this.bloomDecay * dt);
